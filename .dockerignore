@@ -1,0 +1,36 @@
+# Version control
+.git/
+.gitignore
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.jwt_secret_dev
+
+# Database and SQLite sidecars
+data/openpmx.db*
+
+# Generated runtime logs
+data/logs/
+logs/
+*.log
+
+# Generated reports and work orders
+data/reports/
+reports/
+data/work_orders/
+work_orders/
+
+# Python cache and byte-code
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Tests
+tests/
+
+# Frontend dependencies and builds
+dashboard/node_modules/
+dist/

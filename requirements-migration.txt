@@ -1,0 +1,15 @@
+# OpenPMX Dedicated Migration Runner — Fully Pinned Dependency Manifest
+# Direct & Transitive Dependencies verified against openpmx-backend-1 runtime
+
+alembic==1.20.1
+SQLAlchemy==2.1.9
+Mako==1.4.3
+MarkupSafe==3.0.4
+pydantic==2.14.4
+pydantic-settings==2.16.3
+pydantic_core==2.50.5
+annotated-types==0.8.0
+typing_extensions==4.16.0
+typing-inspection==0.4.5
+python-dotenv==1.2.4
+PyYAML==6.0.3

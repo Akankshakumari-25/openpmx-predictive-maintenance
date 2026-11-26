@@ -1,0 +1,85 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Dataset files
+data/1st_test/
+data/2nd_test/
+data/3rd_test/
+bearing-dataset.zip
+
+# SQLite Databases & Storage
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/openpmx.db*
+data/*.db
+dist/data/openpmx.db
+
+# Edge Runtime Buffers
+edge/buffer.json
+*.buffer.json
+
+# Environment and Secret Files
+.env
+.env.*
+!.env.example
+.jwt_secret*
+data/.jwt_secret*
+*.pem
+*.key
+
+# Generated Reports & PDFs
+reports/
+data/reports/
+work_orders/
+data/work_orders/
+*.pdf
+!data/Readme Document for IMS Bearing Data.pdf
+
+# Node & Frontend Build Output
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+dist/
+build/
+
+# Python Cache & Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+logs/
+data/logs/
+*.log
+
+# Runtime Alert Configuration Files
+alert_config.json
+last_alert.json
+last_alert*.json
+data/plc_config.json
+
+# OS and System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaging & Installers
+*.spec
+installer/output/
+installer/installer/
+installer/nginx/
+*.exe

@@ -1,0 +1,16 @@
+# OpenPMX Dedicated Migration Runner Image
+# Pinned to exact base image digest and pinned dependency manifest
+FROM python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+WORKDIR /app
+
+# Install pinned direct and transitive migration dependencies
+COPY requirements-migration.txt .
+RUN pip install --no-cache-dir -r requirements-migration.txt
+
+# Copy Alembic configuration, revisions, app models, and runner script
+COPY alembic.ini .
+COPY alembic/ ./alembic/
+COPY app/ ./app/
+COPY scripts/ ./scripts/
+
+CMD ["python", "scripts/migrate.py", "--help"]
